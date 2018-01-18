@@ -1,13 +1,13 @@
 Requirements:
 - Needs to be reliable, even when running solely on watch hardware
-- Should not drain watch battery - it would need an 'active' and an 'inactive' mode
+- Should not drain watch battery - it would probably need an 'active' and an 'inactive' mode
 - Should only require extra hardware if necessary
   - Some watches don't have WiFi - a Bluetooth fallback may be necessary
   - Should work even when watch is disconnected from phone
 
 *NB: when I say accurately in the document, I probably mean precisely. The minimum precision required is per-room, and anything above that is just showing off.*
 
-# Possible Solutions
+# (Some) Possible Solutions
 ## WiFi Positioning
 According to Wikipedia, and anecdotal knowledge, this is already commonly used in industry to do indoor location tracking with a smartphone. While not all Android Wear devices include wifi, most new models do and so this is a viable solution _which would not require the setup of additional hardware_. However, even on watches with WiFi, keeping it enabled and scanning all the time drains battery.
 
