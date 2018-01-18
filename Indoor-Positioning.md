@@ -3,7 +3,7 @@ Requirements:
 - Should not drain watch battery - it would need an 'active' and an 'inactive' mode
 - Should only require extra hardware if necessary
   - Some watches don't have WiFi - a Bluetooth fallback may be necessary
-  - Should work even when watch and phone are disconnected
+  - Should work even when watch is disconnected from phone
 
 *NB: when I say accurately in the document, I probably mean precisely. The minimum precision required is per-room, and anything above that is just showing off.*
 
@@ -22,6 +22,7 @@ Android has a good API for WiFi scanning and collecting signal strengths.
 
 ## Bluetooth LE Beacons
 This works much the same as WiFi, but has some definite pros and cons:
+
 | Pros | Cons |
 |------|------|
 | Since the app would not be constantly polling wifi, and instead using a protocol designed for low energy, there should be less battery drain | The user would have to purchase and set-up BLE beacons in addition to any hardware they already have |
