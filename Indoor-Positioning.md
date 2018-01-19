@@ -35,3 +35,6 @@ In either system, we need a way for the user to map out the space they will be u
 
 Beyond this, I'd like to suggest a hybrid system, allowing the user to place _both_ WiFi and BLE beacons (drag and drop?), as they see fit. This could then be extended later to allow placement of any other devices which can detect range - such as a microphone or a depth camera.
 
+## Things that already exist
+- [FIND](https://github.com/schollz/find) is an app-server system that tries to fingerprint a specific room/location based on a short training period. We would need to set up our own server, but the implementation as it is is open source so at the very least we can learn from looking at it.
+
