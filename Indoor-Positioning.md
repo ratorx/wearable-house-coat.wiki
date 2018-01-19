@@ -37,6 +37,7 @@ Beyond this, I'd like to suggest a hybrid system, allowing the user to place _bo
 
 ## Things that already exist
 - [FIND](https://github.com/schollz/find) is an app-server system that tries to fingerprint a specific room/location based on a short training period. We would need to set up our own server, but the implementation as it is is open source so at the very least we can learn from looking at it.
+- [WiFiPS](https://github.com/ajnas/WiFiPS) is another similar system, which seems less polished but also easier to adapt to our own uses (for example, it uses PHP for the server which can be run on the SRCF for free)
 - [IndoorAtlas](http://www.indooratlas.com/) works by fingerprinting magnetic fields instead of WiFi or other - but it seems to be focused on enterprise, where the location that the app is used is known in advance. It's worth looking into whether a section of the API allows users to input their own location - if not, this is not for us.
 
 
