@@ -1,0 +1,3 @@
+In our project, as we are using an Android Wear Watch this may be tricky as we are only provided with one. One of the members in our group already has an Android Wear Watch so between us we have two. This may make our project difficult to debug. Android Wear simulators are available so can help debug technical issues, but this won't be indicative of usability though. 
+
+In order to make the project as usable as possible, we want to use WiFi to determine the location of the user within their house to try and automate house control. This too will be difficult to test and may add a lot of complexity to the project.
