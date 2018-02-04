@@ -22,6 +22,9 @@ When `setLocationListener()` is called, the callback provided is immediately inv
 
 `Room` is an implementation of `Place` - it's currently filled with dummy content, but its implementation should be generic enough to fit in `framework`.
 
+### com.clquebec.framework.people
+Contains classes for working with People, in the multi-user sense. Every `Place` must implement a `getPeople()` method.
+
 ## com.clquebec.implementations
 
 Contains implementations of framework items, for example lights and location providers. This is probably where a lot of the non-UI work will go, once the API in framework has settled
