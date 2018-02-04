@@ -15,6 +15,11 @@ A lot of classes and interfaces for various types of devices. Choose wisely!
 #### com.clquebec.framework.location.IndoorLocationProvider
 An abstract location provider that does all the boring stuff, like calling onChangeListeners and the like. When you extend this, all you have to do is calll `super.changeLocation()` every time you have a new location for this to work.
 
+#### com.clquebec.framework.location.Place / com.clquebec.framework.location.Room
+`Place` is an abstract location (e.g a building). It supports equality by UUID. It's also a `ControllableDeviceGroup`, so all of the devices in a place can be handled as a group as if they were a single device.
+
+`Room` is an implementation of `Place` - it's currently filled with dummy content, but its implementation should be generic enough to fit in `framework`.
+
 When `setLocationListener()` is called, the callback provided is immediately invoked. This means one doesn't have to call `getCurrentLocation()` seperately from `setLocationListener()` and duplicate logic.
 
 ## com.clquebec.implementations
