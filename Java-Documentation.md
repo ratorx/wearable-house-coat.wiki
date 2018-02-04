@@ -33,9 +33,9 @@ Re-usable UI components that are specific to our app. Currently there's a Button
 ## Add a device?
 Implement something in `com.clquebec.wearablehousecoat.framework.controllable` - put the class you make in `com.clquebec.wearablehousecoat.implementations.controllable`.
 
-You'll need to implement getType(), which basically defines which type of device you'd like your device to be recognised and displayed as - in case you implement multiple ControllableDevices (e.g, a speaker/lightbulb combo).
+You'll need to implement `getType()`, which basically defines which type of device you'd like your device to be recognised and displayed as - in case you implement multiple ControllableDevices (e.g, a speaker/lightbulb combo).
 
 ## Add a location service?
-Implement `com.clquebec.wearablehousecoat.framework.location.IndoorLocationProvider`. There are no methods you _need_ to implement, but you'll need to make a constructor and call super.changeLocation() every time you get a new location.
+Implement `com.clquebec.wearablehousecoat.framework.location.IndoorLocationProvider`. There are no methods you _need_ to implement, but you'll need to make a constructor and call `super.changeLocation()` every time you get a new location.
 
-Once you've done that, you can import your location service and use .setLocationChangeListener() to start reacting to location information.
+Once you've done that, you can import your location service and use `.setLocationChangeListener()` to start reacting to location information.
