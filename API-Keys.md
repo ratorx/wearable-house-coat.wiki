@@ -9,7 +9,7 @@ To get the keys, you need access to the clquebec srcf folder.
 * Change directory to the root git directory (There should be a folder called WearableHouseCoat
 * Run 
 
-     ```mkdir -p WearableHouseCoat/app/src/main/java/clquebec/com/environment/ && scp shell.srcf.net:clquebec/environment/Keys.java WearableHouseCoat/app/src/main/java/clquebec/com/environment/Keys.java```
+     ```mkdir -p WearableHouseCoat/app/src/main/java/clquebec/com/environment/ && scp [crsid]@shell.srcf.net:clquebec/environment/Keys.java WearableHouseCoat/app/src/main/java/clquebec/com/environment/Keys.java```
 
 * If you think the command is too long, blame Tom
 
