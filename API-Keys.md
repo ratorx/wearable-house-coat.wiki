@@ -11,6 +11,8 @@ To get the keys, you need access to the clquebec srcf folder.
 
      ```mkdir -p WearableHouseCoat/app/src/main/java/clquebec/com/environment/ && scp [crsid]@shell.srcf.net:clquebec/environment/Keys.java WearableHouseCoat/app/src/main/java/clquebec/com/environment/Keys.java```
 
+* If this doesn't work, make sure you've replaced [crsid] with your actual crsid.
+
 * If you think the command is too long, blame Tom
 
 ## Updating the file
