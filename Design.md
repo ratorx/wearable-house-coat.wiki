@@ -1,0 +1,1 @@
+The colour scheme we're working with is: https://coolors.co/00a6fb-0582ca-006494-003554-051923. Please make sure that you conform to this. Pure black is **NOT** allowed. Pure white is.
