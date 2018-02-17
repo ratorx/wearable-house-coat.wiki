@@ -1,6 +1,6 @@
 # API Keys
 
-We don't keep API Keys in the Git repo. (Well most of us *cough* Tom *cough*).
+We don't keep API Keys in the Git repo. (Well most of us *cough* Tom & Leo *cough*).
 
 To get the keys, you need access to the clquebec srcf folder.
 
