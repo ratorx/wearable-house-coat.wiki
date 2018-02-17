@@ -15,5 +15,4 @@ To get the keys, you need access to the clquebec srcf folder.
 
 ## Updating the file
 
-* Delete the existing file
-* Follow the instructions above
+Follow getting the file instructions
