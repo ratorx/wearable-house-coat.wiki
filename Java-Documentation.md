@@ -43,6 +43,8 @@ Implement something in `com.clquebec.wearablehousecoat.framework.controllable` -
 
 You'll need to implement `getType()`, which basically defines which type of device you'd like your device to be recognised and displayed as - in case you implement multiple ControllableDevices (e.g, a speaker/lightbulb combo).
 
+You'll also need to create a constructor with the signature `<init>(Context c, UUID id, JSONObject config)` to allow your device to be created by the app. If `getID()` doesn't return the ID passed in this constructor, then you are breaking a contract for this class. `config` encodes arbitrary extra data that your device expects.
+
 ## Add a location service?
 Implement `com.clquebec.wearablehousecoat.framework.location.IndoorLocationProvider`. There are no methods you _need_ to implement, but you'll need to make a constructor and call `super.changeLocation()` every time you get a new location.
 
