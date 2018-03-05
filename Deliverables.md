@@ -1,6 +1,5 @@
-# Presentation
-
-[Presentation](https://docs.google.com/presentation/d/1ekAoTARbE1plKaGR2oBV8icuv50q5_222EPY9995njY/edit#slide=id.p)
+# [Presentation](https://docs.google.com/presentation/d/1ekAoTARbE1plKaGR2oBV8icuv50q5_222EPY9995njY/edit#slide=id.p)
+)
 
 # Final Report
 
