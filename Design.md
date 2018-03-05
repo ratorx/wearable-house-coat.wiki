@@ -1,4 +1,9 @@
-[This is the colour scheme we're working with.](https://coolors.co/00a6fb-0582ca-006494-003554-051923). 
+![Image Colour Scheme](https://raw.githubusercontent.com/ratorx/wearable-house-coat/master/Capture.PNG)
 
-- Pure black is **NOT** allowed. 
-- Pure white is.
+Documenting our colour scheme allows us to ensure consistency between all the components of our app.
+
+Here are some important notes on the colour scheme:
+
+- Pure black is *not* allowed as it creates inconsistency
+- Pure white is allowed for text
+- Pure colours like red or green are allowed for important information in UIs
