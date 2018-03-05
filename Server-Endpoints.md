@@ -3,16 +3,106 @@
 The FIND server has been modified to provide additional endpoints to enable communication between the watch app and frontend and listen for automation triggers. These changes are not yet committed.
 
 ## GET /config
-This will get the latest config JSON.
+This gets the latest shared config for the Watch app and the website. The format of JSON is as follows:
+```json
+{
+  "data": {
+    "devices": [
+      {
+        "config": {
+          "parameter 1": "argument 1",
+          "parameter 2": "argument 2"
+        },
+        "name": "Sample Name",
+        "type": "Device type (Java Class)",
+        "uid": "Sample UID"
+      }
+    ],
+    "people": [
+      {
+        "email": "name@domain.ext",
+        "name": "Sample User Name",
+        "uid": "Sample UID"
+      }
+    ],
+    "rooms": [
+      {
+        "devices": [
+          "UID 1"
+        ],
+        "name": "Sample Room Name",
+        "uid": "Sample UID"
+      }
+    ],
+    "server": "SERVER URL"
+  }
+}
+```
 
 ## PUT /config
-This will update the config JSON. After a successful PUT request it will also inform the front-end (apparently Firebase messages supports this, but I'll have to look into it). Probably best if only 1 person is allowed to modify config as otherwise we will get data loss with multiple concurrent config modifications (MRSW setup for config).
+Updates the config.json on the server - BE CAREFUL! The server does no validation on the new config, so if it's badly formatted, the watch and website stops working and you should feel bad. The server operator accepts no responsibility for loss of data.
 
 ## GET /adduser
-This is used by the Watch app to register for push notifications. There is currently no functionality to remove user, but it will update a user's key if another request is sent (e.g. after uninstall). (Currently not very secure as any user can change any other user's info, but I don't see a way around this. Let me know if you think of something which can be implemented quickly).
+Registers a user for automations. This is required to get the Firebase Client ID to send push notifications to a Android Wear device. Without this key, automations cannot be triggered. Should be called by the app after every install.
 
 ## GET /automations
-Returns a map of all automations (mapping is user email to automation list). If a user's name is specified as a query parameter, then it returns that user's automations.
+Optional query parameter: ?user=SAMPLE UID
+Returns a map of all the automations with user UID as key
+With the query parameter, returns a list of of automations
+w/o query:
+```json
+{
+  "User UID of creator": [
+    {
+      "Me": "User UID of creator",
+      "Locations": {
+        "Sample User UID": "Location Name"
+      },
+      "Actions": [
+        {
+          "device": "Sample Device UID",
+          "method": "Method Name in Java Class",
+          "parameters": [
+            "Argument Type 1"
+          ],
+          "arguments": [
+            "Argument Value 1"
+          ]
+        }
+      ],
+      "LeaveActions": []
+        }
+      ]
+    }
+  ]
+}
+```
 
+w/ query:
+```json
+[
+    {
+      "Me": "User UID of creator",
+      "Locations": {
+        "Sample User UID": "Location Name"
+      },
+      "Actions": [
+        {
+          "device": "Sample Device UID",
+          "method": "Method Name in Java Class",
+          "parameters": [
+            "Argument Type 1"
+          ],
+          "arguments": [
+            "Argument Value 1"
+          ]
+        }
+      ],
+      "LeaveActions": []
+        }
+      ]
+    }
+  ]
+```
 ## PUT /automations
-Query parameter required. Updates a single user's automation list. This will not inform other people of changes. However, ideally a user should only be making config changes from 1 place at a time. (Again not very secure, but also can't see a fix on our timescale)
+Put automations to server. Works with and without the query parameter (described above). Same disclaimer applies as PUT /config
