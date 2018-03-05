@@ -12,22 +12,41 @@ Contains 'pure' classes and interfaces, (mostly) unladen from actual implementat
 A lot of classes and interfaces for various types of devices. Choose wisely!
 
 ### com.clquebec.framework.location
+
 #### com.clquebec.framework.location.IndoorLocationProvider
-An abstract location provider that does all the boring stuff, like calling onChangeListeners and the like. When you extend this, all you have to do is calll `super.changeLocation()` every time you have a new location for this to work.
+An interface inheriting from `LocationUpdater`, `LocationCalibrator`, and `LocationGetter`. 
 
-When `setLocationListener()` is called, the callback provided is immediately invoked. This means one doesn't have to call `getCurrentLocation()` seperately from `setLocationListener()` and duplicate logic.
+#### com.clquebec.framework.location.LocationUpdater
 
-#### com.clquebec.framework.location.Place / com.clquebec.framework.location.Room
-`Place` is an abstract location (e.g a building). It supports equality by UUID. It's also a `ControllableDeviceGroup`, so all of the devices in a place can be handled as a group as if they were a single device.
+Method signatures for anything which supports _updating_ user locations.
 
-`Room` is an implementation of `Place` - it's currently filled with dummy content, but its implementation should be generic enough to fit in `framework`.
+#### com.clquebec.framework.location.LocationCalibrator
+
+Method signatures for anything which supports _calibrating_ user locations.
+
+#### com.clquebec.framework.location.LocationCalibrator
+
+Method signatures for anything which supports _calibrating_ user locations.
+
+#### com.clquebec.framework.location.{Place / Room / Building}
+`Place` is an abstract location (e.g a `Building`). It supports equality by UUID. It's also a `ControllableDeviceGroup`, so all of the devices in a place can be handled as a group as if they were a single device.
+
+`Room` and `Building` are implementations of `Place`, heavily tied in to the implementation of the app.
 
 ### com.clquebec.framework.people
-Contains classes for working with People, in the multi-user sense. Every `Place` must implement a `getPeople()` method.
+Contains classes for working with People, in the multi-user sense. `LocationCalibrator` and `LocationUpdater` both rely on knowing a Person, or at least a Person UUID, to know who to calibrate for.
+
+### com.clquebec.framework.storage
+
+In this package is the `ConfigurationStore`, which loads in a configuration JSON from the web server, instantiates devices, and otherwise sets-up the app.
 
 ## com.clquebec.implementations
 
-Contains implementations of framework items, for example lights and location providers. This is probably where a lot of the non-UI work will go, once the API in framework has settled
+Contains implementations of framework items, for example lights and location providers. This is where a lot of the non-UI work is.
+
+### com.clquebec.implementations.controllable
+
+Devices must be placed in this package in order to be automatically loaded in by the app.
 
 ## com.clquebec.wearablehousecoat
 
