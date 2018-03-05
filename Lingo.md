@@ -2,6 +2,5 @@ This page contains all the necessary lingo associated with our app. Having this 
 ***
 | **Term**      | Definition    
 | ------------- |:-------------:
-| **Automation**| A routine that the user can set up that allows a smart device to x when y happens.
-| **Scene**    |A series of settings across multiple smart devices that can define the atmosphere of the room     
+| **Automation**| A mapping from triggers to actions taken on a device. For example, "If Tim is in Room A, and Tom is in Room B, turn on device C"     
      
