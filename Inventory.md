@@ -2,7 +2,7 @@
 | ------------- |:-------------:|------------:  |
 | **3x Lamps**  | 61            | Tim           |
 | **3x Hue Bulbs**  | 61            | Tim           |
-| **Hue Bridge**  | x            | Tim           |
-| **Chromecast**  | x            | Tim           |
-| **Huwaei Watch 2**  | x            | Tim           |
-| **Spare boxes**  | y            | Tim           |
+| **Hue Bridge**  | 61            | Tim           |
+| **Chromecast**  | 61            | Tim           |
+| **Huwaei Watch 2**  | 61            | Tim           |
+| **Spare boxes**  | 62            | Tim           |
