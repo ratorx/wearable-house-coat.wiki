@@ -1,3 +1,5 @@
+**EDIT: We have gone with FIND as the main architecture.**
+
 Requirements:
 - Needs to be reliable, even when running solely on watch hardware
 - Should not drain watch battery - it would probably need an 'active' and an 'inactive' mode
